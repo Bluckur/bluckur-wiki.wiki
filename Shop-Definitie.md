@@ -1,4 +1,14 @@
+# Architecture
+
 ![Shop Architecture](https://raw.githubusercontent.com/Bluckur/bluckur-wiki/master/Shop/Shop%20Architecture.png)
+
+# Domain
+
+![Domain Model](https://raw.githubusercontent.com/Bluckur/bluckur-wiki/master/Shop/domeinmodel-shop.png)
+
+# ERD
+
+![ERD](https://raw.githubusercontent.com/Bluckur/bluckur-wiki/master/Shop/erd-shop.png)
 
 # Flow
 
