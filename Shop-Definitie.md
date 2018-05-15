@@ -1,3 +1,5 @@
+![Shop Architecture](https://raw.githubusercontent.com/Bluckur/bluckur-wiki/master/Shop/Shop%20Architecture.png)
+
 # Flow
 
 Hieronder worden de verschillende flows beschreven die gerealiseerd moeten worden binnen de shop functionaliteit
