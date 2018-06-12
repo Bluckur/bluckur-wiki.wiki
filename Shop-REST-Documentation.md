@@ -1,5 +1,7 @@
 # Rest Interface
+
 De Explorer biedt vier REST endpoints:
+
 1. Authentication Endpoint
 2. Customer Endpoint
 3. Product Endpoint
@@ -17,7 +19,7 @@ Enkele requests vereisen authenticatie. Deze methoden zijn aangemerkt met een *.
 
 | ID | Type | Path | Beschrijving |
 | ----- | ----- | --------------------------------------------------------------- | -------------------------------- |
-| CG1* | GET | /customer/get/{publicKeyHash} | Een GET request om de leverinformatie van een customer op te vragen. |	
+| CG1* | GET | /customer/get/{publicKeyHash} | Een GET request om de leverinformatie van een customer op te vragen. |
 
 ## Product Endpoint
 
@@ -37,4 +39,3 @@ Enkele requests vereisen authenticatie. Deze methoden zijn aangemerkt met een *.
 | PUG3 | GET | /purchase/get/by/{publishKeyHash} | Een GET request om een purchase met een specifieke publicKeyHash op te halen. |
 | PUG4 | GET | /purchase/get/unprocessed | Een GET request om alle purchases die unprocessed zijn op te halen. |
 | PUG5* | GET | /purchase/process/{id} | Een GET request welk een purchase op processed zet. |
-
