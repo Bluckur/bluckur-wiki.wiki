@@ -1,6 +1,6 @@
 # Introductie
 
-DI
+DIt
 
 ## Architectuur
 
